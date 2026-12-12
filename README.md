@@ -1,4 +1,4 @@
-# Salut, moi c'est Jordan 👋
+# Salut, moi c'est Clément 👋
 
 **Développeur Full Stack en reconversion**, basé à Montpellier.
 J'aime construire des applications de bureau soignées qui simplifient la vie sur Windows, et des applications web de bout en bout, du front à l'API.
@@ -27,6 +27,8 @@ J'aime construire des applications de bureau soignées qui simplifient la vie su
 </table>
 
 **📚 Nabu** : application de gestion de paquets et de corpus de documents, avec un [front en JavaScript](https://github.com/Lasdepic/frontend_nabu) et une [API REST en PHP](https://github.com/Lasdepic/backend_nabu) (JWT, MySQL).
+
+**🥫 FreshTrack** : application mobile de suivi des dates de péremption, avec notifications avant expiration, pour les professionnels comme pour les particuliers (Flutter, Firebase).
 
 ## 🧰 Stack
 
