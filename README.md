@@ -1,4 +1,4 @@
-# Salut, moi c'est Clément 👋
+# Salut, moi c'est Jordan 👋
 
 **Développeur Full Stack en reconversion**, basé à Montpellier.
 J'aime construire des applications de bureau soignées qui simplifient la vie sur Windows, et des applications web de bout en bout, du front à l'API.
