@@ -26,9 +26,13 @@ J'aime construire des applications soignées qui simplifient la vie : sur Window
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🥫 FreshTrack</h3>
-      <p align="center"><img src="assets/freshtrack-logo.png" alt="Logo FreshTrack" width="120"></p>
+      <h3><img src="assets/freshtrack-logo.png" alt="" width="28" align="top"> FreshTrack</h3>
       <p>Application mobile de suivi des dates de péremption. Fini les produits oubliés au fond du stock ou du frigo : FreshTrack te prévient avant qu'ils expirent.</p>
+      <p align="center">
+        <img src="assets/freshtrack-accueil.jpg" alt="FreshTrack : produits de la semaine classés par urgence" width="32%">
+        <img src="assets/freshtrack-ajout.jpg" alt="FreshTrack : ajout d'un produit avec scan du code-barres" width="32%">
+        <img src="assets/freshtrack-login.jpg" alt="FreshTrack : connexion" width="32%">
+      </p>
       <ul>
         <li>📅 Suivi des dates de tous tes produits</li>
         <li>🔔 Notifications avant expiration</li>
@@ -42,6 +46,11 @@ J'aime construire des applications soignées qui simplifient la vie : sur Window
     <td width="50%" valign="top">
       <h3>📚 Nabu</h3>
       <p>Application web de gestion de paquets et de corpus de documents : utilisateurs, paquets de documents et historique des envois.</p>
+      <a href="assets/nabu-accueil.jpg"><img src="assets/nabu-accueil.jpg" alt="Nabu : tableau des paquets avec statuts d'envoi" width="100%"></a>
+      <p>
+        <a href="assets/nabu-admin.jpg"><img src="assets/nabu-admin.jpg" alt="Nabu : administration des utilisateurs" width="49%"></a>
+        <a href="assets/nabu-login.jpg"><img src="assets/nabu-login.jpg" alt="Nabu : connexion" width="49%"></a>
+      </p>
       <ul>
         <li>🖥️ <a href="https://github.com/Lasdepic/frontend_nabu">Front-end en JavaScript</a></li>
         <li>⚙️ <a href="https://github.com/Lasdepic/backend_nabu">API REST en PHP</a> avec authentification JWT</li>
