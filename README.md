@@ -1,7 +1,7 @@
 # Salut, moi c'est Clément 👋
 
 **Développeur Full Stack en reconversion**, basé à Montpellier.
-J'aime construire des applications de bureau soignées qui simplifient la vie sur Windows, et des applications web de bout en bout, du front à l'API.
+J'aime construire des applications soignées qui simplifient la vie : sur Windows, sur mobile et sur le web, du front à l'API.
 
 ## 🚀 Projets phares
 
@@ -24,11 +24,36 @@ J'aime construire des applications de bureau soignées qui simplifient la vie su
       <p><a href="https://github.com/Lasdepic/winPilot-releases/releases/latest"><b>⬇️ Télécharger</b></a> · <a href="https://lasdepic.github.io/winPilot-releases/">🌐 Site web</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🥫 FreshTrack</h3>
+      <p align="center"><img src="assets/freshtrack-logo.png" alt="Logo FreshTrack" width="120"></p>
+      <p>Application mobile de suivi des dates de péremption. Fini les produits oubliés au fond du stock ou du frigo : FreshTrack te prévient avant qu'ils expirent.</p>
+      <ul>
+        <li>📅 Suivi des dates de tous tes produits</li>
+        <li>🔔 Notifications avant expiration</li>
+        <li>🏪 Pensée pour les professionnels, utile aussi aux particuliers</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+        <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 Nabu</h3>
+      <p>Application web de gestion de paquets et de corpus de documents : utilisateurs, paquets de documents et historique des envois.</p>
+      <ul>
+        <li>🖥️ <a href="https://github.com/Lasdepic/frontend_nabu">Front-end en JavaScript</a></li>
+        <li>⚙️ <a href="https://github.com/Lasdepic/backend_nabu">API REST en PHP</a> avec authentification JWT</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+      </p>
+    </td>
+  </tr>
 </table>
-
-**📚 Nabu** : application de gestion de paquets et de corpus de documents, avec un [front en JavaScript](https://github.com/Lasdepic/frontend_nabu) et une [API REST en PHP](https://github.com/Lasdepic/backend_nabu) (JWT, MySQL).
-
-**🥫 FreshTrack** : application mobile de suivi des dates de péremption, avec notifications avant expiration, pour les professionnels comme pour les particuliers (Flutter, Firebase).
 
 ## 🧰 Stack
 
