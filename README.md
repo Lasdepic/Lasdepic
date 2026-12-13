@@ -32,7 +32,7 @@ J'aime construire des applications soignées qui simplifient la vie : sur Window
         <img src="assets/freshtrack-accueil.jpg" alt="FreshTrack : produits classés par urgence, filtre par rayon" width="24%">
         <img src="assets/freshtrack-sombre.jpg" alt="FreshTrack : glisser une fiche pour la marquer jetée, en mode sombre" width="24%">
         <img src="assets/freshtrack-equipe.jpg" alt="FreshTrack : équipe, rôles et invitation en attente" width="24%">
-        <img src="assets/freshtrack-bilan.jpg" alt="FreshTrack : onglet Bilan, détail par rayon et courbe" width="24%">
+        <img src="assets/freshtrack-bilan.jpg" alt="FreshTrack : Bilan, stock actuel, produits ajoutés, retirés et jetés" width="24%">
       </p>
       <ul>
         <li>📷 Scan du code-barres et date en un geste</li>
@@ -40,6 +40,8 @@ J'aime construire des applications soignées qui simplifient la vie : sur Window
         <li>🏪 Entreprises : rayons, rôles, invitations par code, accès cloisonnés</li>
         <li>🏠 Foyer partagé : toute la famille voit le frigo</li>
         <li>📊 Bilan par jour, semaine, mois ou année, et export PDF / CSV</li>
+        <li>🌡️ Relevés de températures (HACCP) et produits rangés par frigo</li>
+        <li>📱 Widget Android sur l'écran d'accueil</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
