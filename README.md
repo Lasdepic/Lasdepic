@@ -27,19 +27,23 @@ J'aime construire des applications soignées qui simplifient la vie : sur Window
   <tr>
     <td width="50%" valign="top">
       <h3><img src="assets/freshtrack-logo.png" alt="" width="28" align="top"> FreshTrack</h3>
-      <p>Application mobile de suivi des dates de péremption. Fini les produits oubliés au fond du stock ou du frigo : FreshTrack te prévient avant qu'ils expirent.</p>
+      <p>Application mobile de suivi des dates de péremption, pensée pour les <b>commerces</b> et utile aussi à la maison. Chaque rayon a son équipe, chacun ne voit que ses produits, et tout le monde est prévenu avant qu'ils expirent.</p>
       <p align="center">
-        <img src="assets/freshtrack-accueil.jpg" alt="FreshTrack : produits de la semaine classés par urgence" width="32%">
-        <img src="assets/freshtrack-ajout.jpg" alt="FreshTrack : ajout d'un produit avec scan du code-barres" width="32%">
-        <img src="assets/freshtrack-login.jpg" alt="FreshTrack : connexion" width="32%">
+        <img src="assets/freshtrack-accueil.jpg" alt="FreshTrack : produits classés par urgence, filtre par rayon" width="24%">
+        <img src="assets/freshtrack-sombre.jpg" alt="FreshTrack : glisser une fiche pour la marquer jetée, en mode sombre" width="24%">
+        <img src="assets/freshtrack-equipe.jpg" alt="FreshTrack : équipe, rôles et invitation en attente" width="24%">
+        <img src="assets/freshtrack-bilan.jpg" alt="FreshTrack : bilan du mois par rayon" width="24%">
       </p>
       <ul>
-        <li>📅 Suivi des dates de tous tes produits</li>
-        <li>🔔 Notifications avant expiration</li>
-        <li>🏪 Pensée pour les professionnels, utile aussi aux particuliers</li>
+        <li>📷 Scan du code-barres et date en un geste</li>
+        <li>🔔 Rappels avant expiration, pour tous tes espaces</li>
+        <li>🏪 Entreprises : rayons, rôles, invitations par code, accès cloisonnés</li>
+        <li>🏠 Foyer partagé : toute la famille voit le frigo</li>
+        <li>📊 Bilan anti-gaspillage et export PDF / CSV</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
         <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase">
       </p>
     </td>
